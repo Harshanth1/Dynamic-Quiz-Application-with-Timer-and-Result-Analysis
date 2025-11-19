@@ -1,0 +1,61 @@
+2025-11-19 21:03:22.565 [main] INFO  com.quiz.QuizAutomationTest - Test Suite Setup Completed
+2025-11-19 21:03:22.583 [main] INFO  com.quiz.QuizAutomationTest - Test Class Setup Initiated
+2025-11-19 21:03:22.590 [main] INFO  com.quiz.QuizAutomationTest - Setting up WebDriver...
+2025-11-19 21:03:24.651 [main] INFO  com.quiz.QuizAutomationTest - WebDriver initialized successfully
+2025-11-19 21:03:24.659 [main] INFO  com.quiz.QuizAutomationTest - TEST 1: Verifying Landing Page
+2025-11-19 21:03:25.659 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/01_LandingPage_20251119_210322.png
+2025-11-19 21:03:25.667 [main] INFO  com.quiz.QuizAutomationTest - Current URL: http://localhost:8000/index.html
+2025-11-19 21:03:25.672 [main] INFO  com.quiz.QuizAutomationTest - Page Title: QuizMaster - Interactive Learning Platform
+2025-11-19 21:03:25.782 [main] INFO  com.quiz.QuizAutomationTest - Landing Page Test Passed
+2025-11-19 21:03:25.784 [main] INFO  com.quiz.QuizAutomationTest - Closing WebDriver
+2025-11-19 21:03:25.931 [main] INFO  com.quiz.QuizAutomationTest - Setting up WebDriver...
+2025-11-19 21:03:26.948 [main] INFO  com.quiz.QuizAutomationTest - WebDriver initialized successfully
+2025-11-19 21:03:26.949 [main] INFO  com.quiz.QuizAutomationTest - TEST 2: Starting Quiz
+2025-11-19 21:03:28.970 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/02_BeforeStart_20251119_210322.png
+2025-11-19 21:03:30.811 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/03_FirstQuestion_20251119_210322.png
+2025-11-19 21:03:30.811 [main] INFO  com.quiz.QuizAutomationTest - Start Quiz Test Passed
+2025-11-19 21:03:30.812 [main] INFO  com.quiz.QuizAutomationTest - Closing WebDriver
+2025-11-19 21:03:30.974 [main] INFO  com.quiz.QuizAutomationTest - Setting up WebDriver...
+2025-11-19 21:03:31.990 [main] INFO  com.quiz.QuizAutomationTest - WebDriver initialized successfully
+2025-11-19 21:03:31.990 [main] INFO  com.quiz.QuizAutomationTest - TEST 3: Answering Questions
+2025-11-19 21:03:35.275 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 1
+2025-11-19 21:03:36.093 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_01_20251119_210322.png
+2025-11-19 21:03:37.162 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 2
+2025-11-19 21:03:38.011 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_02_20251119_210322.png
+2025-11-19 21:03:39.057 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 3
+2025-11-19 21:03:39.860 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_03_20251119_210322.png
+2025-11-19 21:03:40.906 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 4
+2025-11-19 21:03:41.704 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_04_20251119_210322.png
+2025-11-19 21:03:42.747 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 5
+2025-11-19 21:03:43.525 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_05_20251119_210322.png
+2025-11-19 21:03:44.570 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 6
+2025-11-19 21:03:45.402 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_06_20251119_210322.png
+2025-11-19 21:03:46.464 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 7
+2025-11-19 21:03:47.275 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_07_20251119_210322.png
+2025-11-19 21:03:48.337 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 8
+2025-11-19 21:03:49.157 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_08_20251119_210322.png
+2025-11-19 21:03:50.207 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 9
+2025-11-19 21:03:51.000 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_09_20251119_210322.png
+2025-11-19 21:03:52.045 [main] INFO  com.quiz.QuizAutomationTest - Answering Question 10
+2025-11-19 21:03:52.825 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/04_Question_10_20251119_210322.png
+2025-11-19 21:03:52.826 [main] INFO  com.quiz.QuizAutomationTest - All Questions Answered Successfully
+2025-11-19 21:03:52.827 [main] INFO  com.quiz.QuizAutomationTest - Closing WebDriver
+2025-11-19 21:03:53.014 [main] INFO  com.quiz.QuizAutomationTest - Setting up WebDriver...
+2025-11-19 21:03:54.030 [main] INFO  com.quiz.QuizAutomationTest - WebDriver initialized successfully
+2025-11-19 21:03:54.032 [main] INFO  com.quiz.QuizAutomationTest - TEST 4: Submitting Quiz
+2025-11-19 21:04:08.744 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/05_BeforeSubmit_20251119_210322.png
+2025-11-19 21:04:11.071 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/06_ResultPage_20251119_210322.png
+2025-11-19 21:04:11.071 [main] INFO  com.quiz.QuizAutomationTest - Submit Quiz Test Passed
+2025-11-19 21:04:11.073 [main] INFO  com.quiz.QuizAutomationTest - Closing WebDriver
+2025-11-19 21:04:11.282 [main] INFO  com.quiz.QuizAutomationTest - Setting up WebDriver...
+2025-11-19 21:04:12.302 [main] INFO  com.quiz.QuizAutomationTest - WebDriver initialized successfully
+2025-11-19 21:04:12.302 [main] INFO  com.quiz.QuizAutomationTest - TEST 5: Verifying Results
+2025-11-19 21:04:29.203 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/07_DetailedResults_20251119_210322.png
+2025-11-19 21:04:31.434 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/08_PerformanceChart_20251119_210322.png
+2025-11-19 21:04:32.630 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/09_TimeAnalyticsChart_20251119_210322.png
+2025-11-19 21:04:33.854 [main] INFO  com.quiz.QuizAutomationTest - Screenshot saved: screenshots/10_CompleteAnalyticsPage_20251119_210322.png
+2025-11-19 21:04:38.867 [main] INFO  com.quiz.QuizAutomationTest - Result Analysis Test Passed
+2025-11-19 21:04:38.869 [main] INFO  com.quiz.QuizAutomationTest - Closing WebDriver
+2025-11-19 21:04:39.042 [main] INFO  com.quiz.QuizAutomationTest - Test Class Teardown Completed
+2025-11-19 21:04:39.297 [main] INFO  com.quiz.QuizAutomationTest - Test Suite Teardown Completed
+2025-11-19 21:04:39.299 [main] INFO  com.quiz.QuizAutomationTest - Opening test results: test-reports/QuizAutomationReport_20251119_210322.html

@@ -1,0 +1,168 @@
+=================================================================================
+QUIZ APPLICATION AUTOMATION TEST - 2025-11-19T21:03:22.583339100
+=================================================================================
+
+[SETUP] Initializing WebDriver
+[SETUP] WebDriver initialized - Chrome Browser
+
+[TEST 1] VERIFY LANDING PAGE
+---------------------------------------------------------------------------------
+[ACTION] Navigated to URL: http://localhost:8000/index.html
+[SCREENSHOT] Saved: screenshots/01_LandingPage_20251119_210322.png
+[VERIFY] Current URL: http://localhost:8000/index.html
+[VERIFY] Page Title: QuizMaster - Interactive Learning Platform
+[VERIFY] Landing Page is displayed
+[VERIFY] Category dropdown is present
+[VERIFY] Difficulty dropdown is present
+[VERIFY] Start Quiz button is present and enabled
+[RESULT] Landing Page Test - PASSED
+
+[TEARDOWN] Closing browser
+
+[SETUP] Initializing WebDriver
+[SETUP] WebDriver initialized - Chrome Browser
+
+[TEST 2] START QUIZ
+---------------------------------------------------------------------------------
+[ACTION] Selected category: General Knowledge
+[ACTION] Selected difficulty: Easy
+[SCREENSHOT] Saved: screenshots/02_BeforeStart_20251119_210322.png
+[ACTION] Clicked 'Start Quiz' button
+[VERIFY] Quiz page is now active
+[VERIFY] First question displayed: What is the capital of France?
+[VERIFY] Timer is displayed and running
+[VERIFY] 4 answer options are displayed
+[SCREENSHOT] Saved: screenshots/03_FirstQuestion_20251119_210322.png
+[RESULT] Start Quiz Test - PASSED
+
+[TEARDOWN] Closing browser
+
+[SETUP] Initializing WebDriver
+[SETUP] WebDriver initialized - Chrome Browser
+
+[TEST 3] ANSWER ALL QUESTIONS
+---------------------------------------------------------------------------------
+
+[QUESTION 1]
+Question: What is the capital of France?
+[ACTION] Selected answer 3: Paris
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_01_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 2]
+Question: How many continents are there?
+[ACTION] Selected answer 3: 7
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_02_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 3]
+Question: What color do you get by mixing red and white?
+[ACTION] Selected answer 1: Pink
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_03_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 4]
+Question: How many days are in a week?
+[ACTION] Selected answer 3: 7
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_04_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 5]
+Question: Which animal is known as the 'King of the Jungle'?
+[ACTION] Selected answer 3: Lion
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_05_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 6]
+Question: What is 5 + 3?
+[ACTION] Selected answer 3: 8
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_06_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 7]
+Question: Which season comes after summer?
+[ACTION] Selected answer 3: Autumn
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_07_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 8]
+Question: How many legs does a spider have?
+[ACTION] Selected answer 2: 8
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_08_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 9]
+Question: What is the opposite of 'hot'?
+[ACTION] Selected answer 2: Cold
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_09_20251119_210322.png
+[ACTION] Clicked 'Next' button
+
+[QUESTION 10]
+Question: Which planet is known as the Red Planet?
+[ACTION] Selected answer 2: Mars
+[VERIFY] Answer selected successfully
+[SCREENSHOT] Saved: screenshots/04_Question_10_20251119_210322.png
+
+[RESULT] Answer Questions Test - PASSED
+All 10 questions answered successfully
+
+[TEARDOWN] Closing browser
+
+[SETUP] Initializing WebDriver
+[SETUP] WebDriver initialized - Chrome Browser
+
+[TEST 4] SUBMIT QUIZ
+---------------------------------------------------------------------------------
+[SCREENSHOT] Saved: screenshots/05_BeforeSubmit_20251119_210322.png
+[ACTION] Clicked 'Submit Quiz' button
+[VERIFY] Result page is now active
+[SCREENSHOT] Saved: screenshots/06_ResultPage_20251119_210322.png
+[RESULT] Submit Quiz Test - PASSED
+
+[TEARDOWN] Closing browser
+
+[SETUP] Initializing WebDriver
+[SETUP] WebDriver initialized - Chrome Browser
+
+[TEST 5] VERIFY RESULT ANALYSIS
+---------------------------------------------------------------------------------
+[VERIFY] Final Score: 10/10
+[VERIFY] Score Percentage: 100%
+[VERIFY] Correct Answers: 10
+[VERIFY] Incorrect Answers: 0
+[VERIFY] Total Time: 10s
+[VERIFY] Performance chart is displayed
+[VERIFY] Time spent chart is displayed
+[VERIFY] Detailed breakdown shows all 10 questions
+[SCREENSHOT] Saved: screenshots/07_DetailedResults_20251119_210322.png
+[SCREENSHOT] Saved: screenshots/08_PerformanceChart_20251119_210322.png
+[SCREENSHOT] Saved: screenshots/09_TimeAnalyticsChart_20251119_210322.png
+[SCREENSHOT] Saved: screenshots/10_CompleteAnalyticsPage_20251119_210322.png
+
+================================================================================
+QUIZ RESULTS SUMMARY
+================================================================================
+Score: 10/10 (100%)
+Correct Answers: 10
+Incorrect Answers: 0
+Total Time: 10s
+Analytics Screenshots: 4 additional screenshots captured
+================================================================================
+[INFO] Displaying analytics page for 5 seconds...
+
+[RESULT] Result Analysis Test - PASSED
+
+[TEARDOWN] Closing browser
+
+================================================================================
+TEST EXECUTION COMPLETED - 2025-11-19T21:04:39.042588
+================================================================================

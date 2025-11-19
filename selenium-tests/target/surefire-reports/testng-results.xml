@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-19T21:03:22 IST" name="Quiz Automation Test Suite" finished-at="2025-11-19T21:04:39 IST" duration-ms="76475">
+    <groups>
+    </groups>
+    <test started-at="2025-11-19T21:03:22 IST" name="Dynamic Quiz Application Tests" finished-at="2025-11-19T21:04:39 IST" duration-ms="76475">
+      <class name="com.quiz.QuizAutomationTest">
+        <test-method is-config="true" signature="setupSuite()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:22 IST" name="setupSuite" finished-at="2025-11-19T21:03:22 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupSuite -->
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:22 IST" name="setupClass" finished-at="2025-11-19T21:03:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:22 IST" name="setup" finished-at="2025-11-19T21:03:24 IST" duration-ms="2061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLandingPage()[pri:1, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:24 IST" name="testLandingPage" description="Verify Landing Page Load and Elements" finished-at="2025-11-19T21:03:25 IST" duration-ms="1130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLandingPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:25 IST" name="tearDown" finished-at="2025-11-19T21:03:25 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:25 IST" name="setup" finished-at="2025-11-19T21:03:26 IST" duration-ms="1017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testStartQuiz()[pri:2, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:26 IST" name="testStartQuiz" description="Start Quiz and Verify First Question" finished-at="2025-11-19T21:03:30 IST" depends-on-methods="com.quiz.QuizAutomationTest.testLandingPage" duration-ms="3864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStartQuiz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:30 IST" name="tearDown" finished-at="2025-11-19T21:03:30 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:30 IST" name="setup" finished-at="2025-11-19T21:03:31 IST" duration-ms="1016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAnswerQuestions()[pri:3, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:31 IST" name="testAnswerQuestions" description="Answer All Questions and Navigate Through Quiz" finished-at="2025-11-19T21:03:52 IST" depends-on-methods="com.quiz.QuizAutomationTest.testStartQuiz" duration-ms="20836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAnswerQuestions -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:52 IST" name="tearDown" finished-at="2025-11-19T21:03:53 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:53 IST" name="setup" finished-at="2025-11-19T21:03:54 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSubmitQuiz()[pri:4, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:03:54 IST" name="testSubmitQuiz" description="Submit Quiz and Verify Results" finished-at="2025-11-19T21:04:11 IST" depends-on-methods="com.quiz.QuizAutomationTest.testAnswerQuestions" duration-ms="17040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSubmitQuiz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:11 IST" name="tearDown" finished-at="2025-11-19T21:04:11 IST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:11 IST" name="setup" finished-at="2025-11-19T21:04:12 IST" duration-ms="1020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testResultAnalysis()[pri:5, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:12 IST" name="testResultAnalysis" description="Verify Score Calculation and Result Analysis" finished-at="2025-11-19T21:04:38 IST" depends-on-methods="com.quiz.QuizAutomationTest.testSubmitQuiz" duration-ms="26565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResultAnalysis -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:38 IST" name="tearDown" finished-at="2025-11-19T21:04:39 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:39 IST" name="tearDownClass" finished-at="2025-11-19T21:04:39 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+        <test-method is-config="true" signature="teardownSuite()[pri:0, instance:com.quiz.QuizAutomationTest@1d3ac898]" started-at="2025-11-19T21:04:39 IST" name="teardownSuite" finished-at="2025-11-19T21:04:39 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardownSuite -->
+      </class> <!-- com.quiz.QuizAutomationTest -->
+    </test> <!-- Dynamic Quiz Application Tests -->
+  </suite> <!-- Quiz Automation Test Suite -->
+</testng-results>

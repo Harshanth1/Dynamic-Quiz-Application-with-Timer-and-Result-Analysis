@@ -1,0 +1,27 @@
+# Test Configuration Template
+# Copy this file and update with your specific paths
+
+# Quiz Application URL
+# Update this with the absolute path to your index.html file
+# Windows Example: file:///C:/Users/YourName/Desktop/Quiz/index.html
+# Linux/Mac Example: file:///home/username/projects/quiz/index.html
+# Local Server Example: http://localhost:8000/index.html
+QUIZ_URL=file:///E:/Dynamic%20Quiz%20Application%20with%20Timer%20and%20Result%20Analysis_V1/index.html
+
+# Browser Configuration
+BROWSER=chrome
+BROWSER_HEADLESS=false
+
+# Wait Timeouts (in seconds)
+IMPLICIT_WAIT=10
+EXPLICIT_WAIT=10
+PAGE_LOAD_TIMEOUT=30
+
+# Screenshot Configuration
+SCREENSHOT_ON_PASS=true
+SCREENSHOT_ON_FAIL=true
+
+# Logging Configuration
+LOG_LEVEL=INFO
+CONSOLE_LOG=true
+FILE_LOG=true
